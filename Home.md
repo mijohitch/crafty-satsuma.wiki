@@ -14,7 +14,7 @@ The [GP Connect demonstrator](https://orange.testlab.nhs.uk/) test data is desig
 
 [Allergies and adverse reactions](https://github.com/mijohitch/crafty-satsuma/wiki/Allergies-and-adverse-reactions)
 
-Medication and medical devices
+[Medication and medical devices](https://github.com/mijohitch/crafty-satsuma/wiki/Medication-and-medical-devices)
 
 Hazard log
 
