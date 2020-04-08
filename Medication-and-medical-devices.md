@@ -5,8 +5,8 @@ This section lists the medication included in the test data and describes the so
 
 All medications were recorded as VMP unless otherwise stated.
 
-[Amoxicillin 250mg capsules](www.google.com)
-[Ascorbic acid 100mg tablets](www.google.com)
+* [Amoxicillin 250mg capsules](www.google.com)
+* [Ascorbic acid 100mg tablets](www.google.com)
 [Atorvastatin 20mg tablets](www.google.com)
 [Bendroflumethiazide 2.5mg/5ml oral suspension](www.google.com)
 [Co-codamol 15mg/500mg tablets](www.google.com)
