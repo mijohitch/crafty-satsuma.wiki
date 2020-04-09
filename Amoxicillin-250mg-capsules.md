@@ -5,15 +5,15 @@ The statement, plan and order all have a status of ‘completed’ and the medic
 
 ## Clinical risks associated with this item
 
-****Hazard 2 
+**Hazard 2 **
 
 Inconsistencies on the coding of allergies
 
-****Hazard 19 
+**Hazard 19 ** 
 
 Risk of duplication due to sharing 
 
-****Hazard 45 
+**Hazard 45 **
 
 Medication not prescribed by a GP practice clinician but within the GP record is not retrieved or it is not known where they were prescribed 
 
