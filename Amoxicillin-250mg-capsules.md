@@ -1,0 +1,1 @@
+This is an acute medication ordered in the past as a delayed prescription (denoted by the prescription type ‘delayed-prescribing’) which was subsequently completed the course duration. The statement, plan and order all have a status of ‘completed’ and the medication will be absent if a medication request is sent with a recent search from date.
