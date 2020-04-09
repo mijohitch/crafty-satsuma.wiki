@@ -1,7 +1,8 @@
-Description
+This is an acute, delayed prescribe medication denoted by the prescription type ‘delayed-prescribing’. This is dated for issue in the future. The status is ‘active’. 
 
 ## Key points for this test data item
-Text
+The order is included with its future dispense validity start date.
+It includes patient and prescriber instruction notes.
 
 ## Clinical risks associated with this item
 
