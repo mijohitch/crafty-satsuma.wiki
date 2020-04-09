@@ -1,0 +1,1 @@
+Omeprazole 20mg gastro-resistant capsules
