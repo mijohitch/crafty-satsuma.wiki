@@ -1,4 +1,4 @@
-This page lists the medication included in the test data and describes the some of the features the record is provided to demonstrate. The full details of each record can be seen in the supporting [Medications consumer test data spreadsheet](https://github.com/mijohitch/crafty-satsuma/blob/master/pages/clinical_safety/Medications%20consumer%20test%20data%20v0.1.xlsx), which has the data extracted from the JSON response in a more readily viewable format. Reference values are included in the hidden columns to make it easier to find the medication in the JSON file if required.
+This page lists the medication included in the test data and describes the some of the features the record is provided to demonstrate. The full details of each record can be seen in the supporting [Medications consumer test data spreadsheet](/Medications%20consumer%20test%20data%20v0.1.xlsx), which has the data extracted from the JSON response in a more readily viewable format. Reference values are included in the hidden columns to make it easier to find the medication in the JSON file if required.
 
 All medications were recorded as VMP unless otherwise stated.
 
