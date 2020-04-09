@@ -1,7 +1,7 @@
-Description
+This is a repeat medication which has expired by date. The medication was authorised for two repeats which have both been issued.
 
 ## Key points for this test data item
-Text
+Original JSON was extracted when it was active so needs editing or re-extraction or this text needs to reflect it had not expired.
 
 ## Clinical risks associated with this item
 
